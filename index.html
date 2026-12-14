@@ -235,7 +235,7 @@
 <body>
 <div class="app">
   <div id="view"></div>
-  <footer id="pie"><img src="img/guia/pie.webp" width="1080" height="150" alt="© Fiscalía General de la República · Oficialía Mayor · Unidad Especializada de Recursos Humanos. Calle Pedro Moreno, número 109, Colonia Guerrero, Demarcación Territorial Cuauhtémoc, Código Postal 06300, Ciudad de México. Tel. (55) 5346-0000 Ext. 505328 / fgr.org.mx"></footer>
+  <footer id="pie"><img src="Paso_A_imagenes_guia/img/guia/pie.webp" width="1080" height="150" alt="© Fiscalía General de la República · Oficialía Mayor · Unidad Especializada de Recursos Humanos. Calle Pedro Moreno, número 109, Colonia Guerrero, Demarcación Territorial Cuauhtémoc, Código Postal 06300, Ciudad de México. Tel. (55) 5346-0000 Ext. 505328 / fgr.org.mx"></footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -309,7 +309,7 @@ const GUIDE = [
 const GIDX = Object.fromEntries(GUIDE.map((g,i)=>[g.id,i]));
 
 function head(){
-  return `<figure class="shot"><img src="img/guia/encabezado.webp" width="1080" height="204" alt="Fiscalía General de la República · Oficialía Mayor · Unidad Especializada de Recursos Humanos · Unidad de Prestaciones y Servicios · Administración Especializada de Vinculación y Servicio Social · Administración Especial del Programa de Servicio Social y Prácticas Profesionales">${hot("#/guia",[0,0,430,204],204,"Inicio de la guía","home")}</figure>
+  return `<figure class="shot"><img src="Paso_A_imagenes_guia/img/guia/encabezado.webp" width="1080" height="204" alt="Fiscalía General de la República · Oficialía Mayor · Unidad Especializada de Recursos Humanos · Unidad de Prestaciones y Servicios · Administración Especializada de Vinculación y Servicio Social · Administración Especial del Programa de Servicio Social y Prácticas Profesionales">${hot("#/guia",[0,0,430,204],204,"Inicio de la guía","home")}</figure>
   <div class="band">${BREAD}</div>`;
 }
 function eyebrow(g){
@@ -361,20 +361,20 @@ function initCarousel(c){
   c.querySelectorAll("[data-dir]").forEach(b=>b.onclick=()=>{const k=Math.max(0,Math.min(figs.length-1,cur()+ +b.dataset.dir));tr.scrollTo({left:figs[k].offsetLeft-(tr.clientWidth-figs[k].clientWidth)/2,behavior:"smooth"})});
 }
 const ANUIES_CAR = carousel("Cómo verificar su institución en la ANUIES",[
-  {img:"img/carrusel/anuies1.webp",txt:"Ingrese al directorio de instituciones asociadas: anuies.mx/instituciones-asociadas."},
-  {img:"img/carrusel/anuies2.webp",txt:"En «Busca por entidad», seleccione su entidad federativa."},
-  {img:"img/carrusel/anuies3.webp",txt:"Localice su institución en la lista. Puede abrir su ficha para confirmar los datos."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/anuies1.webp",txt:"Ingrese al directorio de instituciones asociadas: anuies.mx/instituciones-asociadas."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/anuies2.webp",txt:"En «Busca por entidad», seleccione su entidad federativa."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/anuies3.webp",txt:"Localice su institución en la lista. Puede abrir su ficha para confirmar los datos."},
 ],"Deslice para ver los 3 pasos. (Referente a las páginas consultadas en diciembre de 2026.)");
 const OM_CAR = carousel("Dónde consultar los requisitos y el formato",[
-  {img:"img/carrusel/om1.webp",txt:"Ingrese a la página de la Oficialía Mayor: fgr.org.mx/swb/FGR/OM."},
-  {img:"img/carrusel/om2.webp",txt:"Desplácese hasta «Documentos OM» y despliegue «Archivos»."},
-  {img:"img/carrusel/om3.webp",txt:"Seleccione «Consulta PDF» en «Requisitos para Servicio Social y/o Prácticas Profesionales» y en «Solicitud de Servicio Social y Prácticas Profesionales»."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/om1.webp",txt:"Ingrese a la página de la Oficialía Mayor: fgr.org.mx/swb/FGR/OM."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/om2.webp",txt:"Desplácese hasta «Documentos OM» y despliegue «Archivos»."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/om3.webp",txt:"Seleccione «Consulta PDF» en «Requisitos para Servicio Social y/o Prácticas Profesionales» y en «Solicitud de Servicio Social y Prácticas Profesionales»."},
 ],"Deslice para ver los 3 pasos. (Referente a las páginas consultadas en diciembre de 2026.)");
 
 /* ---------- 1. Portada (diapositiva) ---------- */
 function gInicio(){
   const H=1770;
-  $v.innerHTML=`<div class="fade">${shot("img/guia/portada.webp",H,"Servicio Social y Prácticas Profesionales. $1,800 M.N. de apoyo económico mensual; 4 horas continuas, entre las 9:00 y las 20:00 horas; 5 días, de lunes a viernes. Esta guía explica, paso a paso, cómo integrar y enviar su solicitud, qué sucede después y cómo se desarrolla el servicio.",
+  $v.innerHTML=`<div class="fade">${shot("Paso_A_imagenes_guia/img/guia/portada.webp",H,"Servicio Social y Prácticas Profesionales. $1,800 M.N. de apoyo económico mensual; 4 horas continuas, entre las 9:00 y las 20:00 horas; 5 días, de lunes a viernes. Esta guía explica, paso a paso, cómo integrar y enviar su solicitud, qué sucede después y cómo se desarrolla el servicio.",
     hot("#/guia/contenido",[78,1632,1000,1734],H,"Comenzar"))}
     <div class="navrow" style="padding-top:14px"><a class="btn ghost small" href="#/catalogo">Consultar el catálogo de carreras <span>→</span></a></div></div>`;
 }
@@ -383,13 +383,13 @@ function gContenido(){
   const H=1770, rows=[[530,656],[656,796],[796,938],[938,1080],[1080,1222],[1222,1364],[1364,1506]];
   const dest=["beneficios","requisitos","postulacion","paso4","durante","preguntas","informes"];
   const names=["Beneficios del programa","Aspectos a considerar","Postulación al programa","Validación y cita","Durante la prestación del servicio","Preguntas frecuentes","Informes y domicilios"];
-  $v.innerHTML=`<div class="fade">${shot("img/guia/contenido.webp",H,"Contenido: "+names.join(", "),
+  $v.innerHTML=`<div class="fade">${shot("Paso_A_imagenes_guia/img/guia/contenido.webp",H,"Contenido: "+names.join(", "),
     hot("#/guia",[0,0,430,204],H,"Inicio","home")+rows.map((r,i)=>hot("#/guia/"+dest[i],[80,r[0],1000,r[1]],H,names[i])).join(""))}${nav("contenido","Comenzar: Beneficios del programa")}</div>`;
 }
 /* ---------- 3. Beneficios (diapositiva) ---------- */
 function gBeneficios(){
   const H=1770;
-  $v.innerHTML=`<div class="fade">${shot("img/guia/beneficios.webp",H,"Beneficios del programa: experiencia profesional en una institución federal de procuración de justicia; apoyo económico de $1,800.00 M.N. mensuales, por un periodo máximo de 6 meses, previa autorización presupuestal; horario establecido de 4 horas continuas por día, de lunes a viernes, entre las 9:00 y las 20:00 horas; desarrollo profesional mediante la aplicación práctica de los conocimientos de su carrera.",
+  $v.innerHTML=`<div class="fade">${shot("Paso_A_imagenes_guia/img/guia/beneficios.webp",H,"Beneficios del programa: experiencia profesional en una institución federal de procuración de justicia; apoyo económico de $1,800.00 M.N. mensuales, por un periodo máximo de 6 meses, previa autorización presupuestal; horario establecido de 4 horas continuas por día, de lunes a viernes, entre las 9:00 y las 20:00 horas; desarrollo profesional mediante la aplicación práctica de los conocimientos de su carrera.",
     hot("#/guia",[0,0,430,204],H,"Inicio","home")+hot("#/catalogo",[80,1610,1000,1704],H,"Consultar el catálogo de carreras"))}${nav("beneficios")}</div>`;
 }
 /* ---------- 4. Aspectos a considerar ---------- */
@@ -546,21 +546,21 @@ const CARTA_MODELO=`<div class="paper" aria-label="Carta de presentación modelo
 </ol>
 <div class="box warn"><b class="h">No se admiten</b>Cartas firmadas por ausencia (P.A.). Una carta con firma electrónica o código QR, sin firma autógrafa ni sello, no cumple con este requisito: la carta se entrega en original.</div>`;
 const IMSS_CAR = carousel("Cómo descargar la constancia de vigencia de derechos del IMSS",[
-  {img:"img/carrusel/imss1.webp",txt:"Ingrese a Servicios Digitales del IMSS, «Solicitud de constancia de vigencia de derechos»."},
-  {img:"img/carrusel/imss2.webp",txt:"Escriba su CURP, su Número de Seguridad Social (NSS) y su correo electrónico dos veces. Si no conoce su NSS, puede consultarlo en la misma página."},
-  {img:"img/carrusel/imss3.webp",txt:"Escriba las letras de la imagen, respetando mayúsculas y minúsculas, y seleccione «Continuar»."},
-  {img:"img/carrusel/imss4.webp",txt:"Recibirá en su correo el reporte de vigencia de derechos en PDF. Descárguelo e intégrelo a su expediente."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/imss1.webp",txt:"Ingrese a Servicios Digitales del IMSS, «Solicitud de constancia de vigencia de derechos»."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/imss2.webp",txt:"Escriba su CURP, su Número de Seguridad Social (NSS) y su correo electrónico dos veces. Si no conoce su NSS, puede consultarlo en la misma página."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/imss3.webp",txt:"Escriba las letras de la imagen, respetando mayúsculas y minúsculas, y seleccione «Continuar»."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/imss4.webp",txt:"Recibirá en su correo el reporte de vigencia de derechos en PDF. Descárguelo e intégrelo a su expediente."},
 ],"Los datos personales están ocultos. (Referente a las páginas consultadas en diciembre de 2026.)");
 const IMSSB_CAR = carousel("Cómo registrarse en el IMSS-Bienestar",[
-  {img:"img/carrusel/imssb1.webp",txt:"Ingrese a imssbienestar.gob.mx y seleccione «Regístrate»."},
-  {img:"img/carrusel/imssb2.webp",txt:"En la página de registro, seleccione «Regístrate aquí»."},
-  {img:"img/carrusel/imssb3.webp",txt:"Antes de comenzar, tenga a la mano su CURP, una fotografía de rostro, una identificación oficial vigente y un correo electrónico."},
-  {img:"img/carrusel/imssb4.webp",txt:"Ingrese su CURP, seleccione «Verificar» y complete el registro con su estado, teléfono celular y correo electrónico."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/imssb1.webp",txt:"Ingrese a imssbienestar.gob.mx y seleccione «Regístrate»."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/imssb2.webp",txt:"En la página de registro, seleccione «Regístrate aquí»."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/imssb3.webp",txt:"Antes de comenzar, tenga a la mano su CURP, una fotografía de rostro, una identificación oficial vigente y un correo electrónico."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/imssb4.webp",txt:"Ingrese su CURP, seleccione «Verificar» y complete el registro con su estado, teléfono celular y correo electrónico."},
 ],"El registro en el IMSS-Bienestar es gratuito. (Referente a las páginas consultadas en diciembre de 2026.)");
 const CURP_CAR = carousel("Cómo descargar su CURP",[
-  {img:"img/carrusel/curp1.webp",txt:"Ingrese a gob.mx/curp. Si conoce su CURP, escríbala y seleccione «Buscar»."},
-  {img:"img/carrusel/curp2.webp",txt:"Si no conoce su CURP, seleccione «Datos Personales» y escriba su nombre, apellidos y fecha de nacimiento."},
-  {img:"img/carrusel/curp3.webp",txt:"Seleccione su sexo y su estado de nacimiento, y elija «Buscar». Descargue la constancia en PDF."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/curp1.webp",txt:"Ingrese a gob.mx/curp. Si conoce su CURP, escríbala y seleccione «Buscar»."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/curp2.webp",txt:"Si no conoce su CURP, seleccione «Datos Personales» y escriba su nombre, apellidos y fecha de nacimiento."},
+  {img:"Paso_A_imagenes_guia/img/carrusel/curp3.webp",txt:"Seleccione su sexo y su estado de nacimiento, y elija «Buscar». Descargue la constancia en PDF."},
 ],"(Referente a las páginas consultadas en diciembre de 2026.)");
 const DOCS=[
   ["Formato de solicitud con fotografía", `PDF editable. Vea <a href="#/guia/formato">cómo llenarlo</a>.`],
@@ -611,10 +611,10 @@ function gFormato(){
     <h2>Ejemplo de formato llenado</h2>
     <p class="reg" style="font-size:14px">Formato con datos ficticios. Los números en rojo señalan los campos que requieren mayor atención.</p>
     ${carousel("Ejemplo de formato de solicitud",[
-      {img:"img/carrusel/formato1.webp",txt:`${N(1)} Fotografía tamaño infantil: fondo blanco, de frente, sin sonreír, sin lentes. ${N(2)} Nombre con acentos. ${N(3)} Domicilio idéntico al de su credencial para votar. ${N(4)} Teléfono local obligatorio.`},
-      {img:"img/carrusel/formato2.webp",txt:`${N(5)} Contacto de emergencia: nombre, parentesco y teléfono. ${N(6)} Porcentaje de créditos con el signo %. ${N(7)} Horario para cubrir 4 horas diarias.`},
-      {img:"img/carrusel/formato3.webp",txt:`${N(8)} Nombre completo y grado académico (Mtra., Mtro., Lic.) de la persona encargada en su institución.`},
-      {img:"img/carrusel/formato4.webp",txt:`${N(9)} Segunda hoja: no la llene ni la firme antes de su cita; escriba solo la fecha.`},
+      {img:"Paso_A_imagenes_guia/img/carrusel/formato1.webp",txt:`${N(1)} Fotografía tamaño infantil: fondo blanco, de frente, sin sonreír, sin lentes. ${N(2)} Nombre con acentos. ${N(3)} Domicilio idéntico al de su credencial para votar. ${N(4)} Teléfono local obligatorio.`},
+      {img:"Paso_A_imagenes_guia/img/carrusel/formato2.webp",txt:`${N(5)} Contacto de emergencia: nombre, parentesco y teléfono. ${N(6)} Porcentaje de créditos con el signo %. ${N(7)} Horario para cubrir 4 horas diarias.`},
+      {img:"Paso_A_imagenes_guia/img/carrusel/formato3.webp",txt:`${N(8)} Nombre completo y grado académico (Mtra., Mtro., Lic.) de la persona encargada en su institución.`},
+      {img:"Paso_A_imagenes_guia/img/carrusel/formato4.webp",txt:`${N(9)} Segunda hoja: no la llene ni la firme antes de su cita; escriba solo la fecha.`},
     ],"Datos ficticios. Deslice para ver las 4 partes; toque una imagen para ampliarla.",{wide:true,label:""})}
     <div class="box warn"><b class="h">Segunda hoja del formato</b>No la llene ni la firme antes de su cita. Escriba solo la fecha; el personal la completa durante su cita.</div>`, "Siguiente: Envío del expediente");
 }
@@ -625,7 +625,7 @@ function gEnvio(){
     <div class="card"><p class="t">Un solo archivo PDF, en este orden</p><ol class="bullets" style="margin:6px 0 0">${ORDEN.map(o=>`<li>${o}</li>`).join("")}</ol></div>
     <h2>Ejemplo de expediente integrado</h2>
     <p class="reg" style="font-size:14px">Así se ve un expediente real de 15 páginas en un solo PDF, en el orden solicitado. El contenido está difuminado para proteger los datos personales.</p>
-    <div class="expd">${[[1,"Formato de solicitud",[1,2]],[2,"Carta de presentación",[3,4]],[3,"Constancia de estudios o historial académico",[5,6]],[4,"Hoja de vigencia de derechos y carnet",[7,8,9]],[5,"CURP",[10]],[6,"Identificación oficial",[11]],[7,"Comprobantes de domicilio y de teléfono fijo",[12,13,14,15]]].map(([n,t,ps])=>`<div class="eg"><div class="et">${N(n)} ${t}</div><div class="ep">${ps.map(p=>`<img src="img/expediente/p${String(p).padStart(2,"0")}.webp" alt="Página ${p} del expediente (difuminada)" loading="lazy">`).join("")}</div></div>`).join("")}</div>
+    <div class="expd">${[[1,"Formato de solicitud",[1,2]],[2,"Carta de presentación",[3,4]],[3,"Constancia de estudios o historial académico",[5,6]],[4,"Hoja de vigencia de derechos y carnet",[7,8,9]],[5,"CURP",[10]],[6,"Identificación oficial",[11]],[7,"Comprobantes de domicilio y de teléfono fijo",[12,13,14,15]]].map(([n,t,ps])=>`<div class="eg"><div class="et">${N(n)} ${t}</div><div class="ep">${ps.map(p=>`<img src="Paso_A_imagenes_guia/img/expediente/p${String(p).padStart(2,"0")}.webp" alt="Página ${p} del expediente (difuminada)" loading="lazy">`).join("")}</div></div>`).join("")}</div>
     <p class="cap" style="text-align:left">Páginas 1 a 15 en un solo archivo PDF, nombrado «apellido paterno, apellido materno y nombres». (Referente a un expediente enviado en noviembre de 2026.)</p>
     <div class="tool"><h3>Asistente de envío</h3>
       <p class="privacy">🔒 Sus datos no se envían ni se guardan: el texto se arma en su dispositivo.</p>
@@ -667,10 +667,10 @@ function gPaso5(){
   page("paso5", `<div class="card"><p class="t">Lugar</p><p class="b">Oficinas de la Administración Especial del Programa de Servicio Social y Prácticas Profesionales: ${DOM_ATENCION}.</p><p class="b reg" style="margin-top:6px">Transporte cercano: ${TRANSPORTE} En Google Maps aparece como «Comunicación Social de la FGR».</p></div>
     <h2>Cómo identificar el inmueble</h2>
     ${carousel("Cómo identificar el inmueble",[
-      {img:"img/guia/fachada.webp",txt:"Edificio de Av. Insurgentes Centro 16, visto desde la avenida. En Google Maps aparece como «Comunicación Social de la FGR»."},
-      {img:"img/guia/entrada.webp",txt:"Acceso con el número 16 en la fachada. Al llegar, regístrese con el código QR de Servicio Social ubicado en la entrada."},
+      {img:"Paso_A_imagenes_guia/img/guia/fachada.webp",txt:"Edificio de Av. Insurgentes Centro 16, visto desde la avenida. En Google Maps aparece como «Comunicación Social de la FGR»."},
+      {img:"Paso_A_imagenes_guia/img/guia/entrada.webp",txt:"Acceso con el número 16 en la fachada. Al llegar, regístrese con el código QR de Servicio Social ubicado en la entrada."},
     ],"Imágenes: Google Street View. (Referente a la captura de imágenes de julio de 2026.)",{wide:true,label:"Foto"})}
-    <a href="${MAP_ATENCION}" target="_blank" rel="noopener" class="card" style="display:block;padding:0;overflow:hidden;text-decoration:none"><img src="img/guia/mapa.webp" alt="Mapa: Av. Insurgentes Centro 16, entre Paseo de la Reforma y Hamburgo, cerca de Plaza Reforma 222" loading="lazy"><p class="b reg" style="padding:9px 13px;font-size:13.5px;color:var(--ink)">Ubicación entre Paseo de la Reforma y la calle Hamburgo, junto a Plaza Reforma 222. Toque el mapa para abrirlo en Google Maps. Datos del mapa ©2026 Google, INEGI.</p></a>
+    <a href="${MAP_ATENCION}" target="_blank" rel="noopener" class="card" style="display:block;padding:0;overflow:hidden;text-decoration:none"><img src="Paso_A_imagenes_guia/img/guia/mapa.webp" alt="Mapa: Av. Insurgentes Centro 16, entre Paseo de la Reforma y Hamburgo, cerca de Plaza Reforma 222" loading="lazy"><p class="b reg" style="padding:9px 13px;font-size:13.5px;color:var(--ink)">Ubicación entre Paseo de la Reforma y la calle Hamburgo, junto a Plaza Reforma 222. Toque el mapa para abrirlo en Google Maps. Datos del mapa ©2026 Google, INEGI.</p></a>
     <h2>Qué llevar a su cita</h2>
     <ol class="steps">${llevar.map((t,i)=>`<li><span class="n">${i+1}</span><span class="tx">${t}</span></li>`).join("")}</ol>
     <div class="card"><p class="t">Al llegar</p><p class="b">Regístrese con el código QR de Servicio Social ubicado en la entrada y llame a las extensiones 505303 o 501487 para informar su llegada.</p></div>
@@ -801,13 +801,13 @@ function csearch(q,lv){const terms=norm(q).split(/\s+/).filter(Boolean);if(!term
   acts.sort((a,b)=>b.hits.length-a.hits.length||coll.compare(a.g.names[0],b.g.names[0]));return{terms,names,acts};}
 const listItem=(e,showLv)=>`<li><a href="#/catalogo/carrera/${e.id}"><span>${esc(e.name)}</span><span class="r">${showLv?lvBadge(e.g.lv):""}→</span></a></li>`;
 
-function cHome(){const H=1768;$v.innerHTML=`<div class="fade">${shot("img/portada.webp",H,"Catálogo de carreras, programas y actividades. Busque su carrera por nombre, explore por área o consulte el listado completo.",
+function cHome(){const H=1768;$v.innerHTML=`<div class="fade">${shot("Paso_A_imagenes_guia/img/portada.webp",H,"Catálogo de carreras, programas y actividades. Busque su carrera por nombre, explore por área o consulte el listado completo.",
   hot("#/catalogo/buscar",[80,1240,1000,1340],H,"Buscar por nombre")+hot("#/catalogo/areas",[80,1382,1000,1482],H,"Explorar por área")+hot("#/catalogo/listado",[80,1524,1000,1620],H,"Ver listado completo (A–Z)"))}
   <div class="navrow" style="padding-top:14px"><a class="btn ghost small" href="#/guia">Guía del programa: requisitos y procedimiento <span>→</span></a></div></div>`;}
 let searchLv="T";
 function cBuscar(params){
   const q=params.get("q")||"";
-  $v.innerHTML=`<div class="fade" style="display:flex;flex-direction:column;flex:1">${shot("img/buscar.webp",640,"Buscar por nombre. Escriba el nombre de su carrera. Si no conoce el nombre exacto, escriba una actividad que le interese.",CHOME(640))}
+  $v.innerHTML=`<div class="fade" style="display:flex;flex-direction:column;flex:1">${shot("Paso_A_imagenes_guia/img/buscar.webp",640,"Buscar por nombre. Escriba el nombre de su carrera. Si no conoce el nombre exacto, escriba una actividad que le interese.",CHOME(640))}
     <div class="zone"><div class="search">${ICON_S}<input id="q" type="search" placeholder="Ej. Derecho, laboratorio, redes…" aria-label="Buscar carrera o actividad" autocomplete="off"><button class="clear" id="clr" aria-label="Borrar" hidden>×</button></div>
     <div class="chips" role="group" aria-label="Nivel"><button class="chip" data-lv="T">Todos</button><button class="chip" data-lv="S">Superior</button><button class="chip" data-lv="M">Medio superior</button></div>
     <div id="out" aria-live="polite"></div></div></div>`;
@@ -826,14 +826,14 @@ function cBuscar(params){
   inp.addEventListener("input",render);clr.onclick=()=>{inp.value="";render();inp.focus()};chips.forEach(c=>c.onclick=()=>{searchLv=c.dataset.lv;sync();render()});
   render();inp.focus();inp.setSelectionRange(inp.value.length,inp.value.length);
 }
-function cAreas(){const H=1768;$v.innerHTML=`<div class="fade">${shot("img/areas.webp",H,"Explorar por área: "+AREAS.map(a=>a.name).join(", "),CHOME(H)+AREAS.map(a=>hot("#/catalogo/area/"+a.id,a.box,H,a.name)).join(""))}</div>`;}
+function cAreas(){const H=1768;$v.innerHTML=`<div class="fade">${shot("Paso_A_imagenes_guia/img/areas.webp",H,"Explorar por área: "+AREAS.map(a=>a.name).join(", "),CHOME(H)+AREAS.map(a=>hot("#/catalogo/area/"+a.id,a.box,H,a.name)).join(""))}</div>`;}
 function cArea(id){const a=AREA[id];if(!a)return cAreas();
   const sec=lv=>{const es=ENTRIES.filter(e=>e.g.a===id&&e.g.lv===lv);return es.length?`<p class="lst-h">${LV[lv]}</p><ul class="lst">${es.map(e=>listItem(e,false)).join("")}</ul>`:""};
-  $v.innerHTML=`<div class="fade" style="display:flex;flex-direction:column;flex:1">${shot("img/encabezado.webp",260,"Fiscalía General de la República",CHOME(260))}
+  $v.innerHTML=`<div class="fade" style="display:flex;flex-direction:column;flex:1">${shot("Paso_A_imagenes_guia/img/encabezado.webp",260,"Fiscalía General de la República",CHOME(260))}
     <div class="area-h"><a class="back" href="#/catalogo/areas">← Explorar por área</a><h1>${a.name}</h1><p>${a.desc}</p></div><div class="zone">${sec("S")}${sec("M")}</div></div>`;}
 let listLv="T";
 function cListado(){
-  $v.innerHTML=`<div class="fade" style="display:flex;flex-direction:column;flex:1">${shot("img/listado.webp",640,"Listado completo. Todas las carreras del catálogo, en orden alfabético.",CHOME(640))}
+  $v.innerHTML=`<div class="fade" style="display:flex;flex-direction:column;flex:1">${shot("Paso_A_imagenes_guia/img/listado.webp",640,"Listado completo. Todas las carreras del catálogo, en orden alfabético.",CHOME(640))}
     <div class="zone"><div class="chips" role="group" aria-label="Nivel" style="margin-top:0"><button class="chip" data-lv="T">Todos</button><button class="chip" data-lv="S">Superior</button><button class="chip" data-lv="M">Medio superior</button></div><div id="lout"></div></div></div>`;
   const chips=[...document.querySelectorAll(".chip[data-lv]")];
   function render(){chips.forEach(c=>c.classList.toggle("on",c.dataset.lv===listLv));const es=ENTRIES.filter(e=>listLv==="T"||e.g.lv===listLv),G={};es.forEach(e=>{const L=norm(e.name[0]).toUpperCase();(G[L]=G[L]||[]).push(e)});
@@ -842,9 +842,9 @@ function cListado(){
   chips.forEach(c=>c.onclick=()=>{listLv=c.dataset.lv;render()});render();
 }
 function cCarrera(id){const e=BY_ID[id];if(!e)return cListado();const g=e.g,others=g.entries.filter(x=>x!==e),H2=465;
-  $v.innerHTML=`<div class="fade">${shot(`img/carreras/${String(e.page).padStart(3,"0")}.webp`,1768,`${e.name} · ${LV[g.lv]}. Actividades: ${g.acts.join(" ")}`,CHOME(1768))}
+  $v.innerHTML=`<div class="fade">${shot(`${e.page<=60?"Paso_B_fichas_007_a_060":"Paso_C_fichas_061_a_113"}/img/carreras/${String(e.page).padStart(3,"0")}.webp`,1768,`${e.name} · ${LV[g.lv]}. Actividades: ${g.acts.join(" ")}`,CHOME(1768))}
     ${others.length?`<p class="also">También aplica para: ${others.map(o=>`<a href="#/catalogo/carrera/${o.id}">${esc(o.name)}</a>`).join(", ")}</p>`:""}
-    ${shot("img/interes.webp",H2,"¿Estas actividades son de su interés? Consulte los beneficios, los requisitos y el procedimiento completo para incorporarse al programa.",
+    ${shot("Paso_A_imagenes_guia/img/interes.webp",H2,"¿Estas actividades son de su interés? Consulte los beneficios, los requisitos y el procedimiento completo para incorporarse al programa.",
       `<a class="hot" href="#/guia/beneficios" aria-label="Conocer el procedimiento" style="left:${115/10.8}%;top:${223/H2*100}%;width:${850/10.8}%;height:${102/H2*100}%"></a><a class="hot" href="#" id="volver" aria-label="Volver" style="left:${80/10.8}%;top:${350/H2*100}%;width:${920/10.8}%;height:${95/H2*100}%"></a>`)}</div>`;
   document.getElementById("volver").onclick=ev=>{ev.preventDefault();if(inApp>1)history.back();else location.hash="#/catalogo/buscar";};
 }
